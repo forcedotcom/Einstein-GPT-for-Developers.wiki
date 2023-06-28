@@ -35,10 +35,11 @@ To install the extensions:
 <img width="1349" alt="install_from_vsix" src="https://github.com/forcedotcom/Einstein-GPT-for-Developers/assets/57969266/2995b772-99ea-4f7f-8b36-4c2fe21fe746">
 
 ## Project Setup
-Einstein GPT for Developers tool is run in the context of a Salesforce DX project. To use this tool: 
+Einstein GPT for Developers tool is run in the context of a Salesforce org, in Salesforce DX project. To use this tool: 
 
-Open an existing Salesforce DX project in VS Code [or set up a new project](https://docs.google.com/document/d/1vIDx5d6COEdqW-cT1-OL79G4wga0UazcmqmIhRM49b0/edit#heading=h.nq5m8jj9zim1).
-Connect to a Salesforce sandbox org or scratch org. You’ll be working on Einstein GPT for Developers within this environment. 
+1. Open an existing Salesforce DX project in VS Code [or set up a new project](https://docs.google.com/document/d/1vIDx5d6COEdqW-cT1-OL79G4wga0UazcmqmIhRM49b0/edit#heading=h.nq5m8jj9zim1).
+
+2. Run the **SFDX: Authorize an Org** command to connect to a Salesforce sandbox org or scratch org. You’ll be working on Einstein GPT for Developers within this environment. 
 
 If you are using scratch orgs, activate Einstein GPT for Developers by turning on an add-on scratch org feature:
 
