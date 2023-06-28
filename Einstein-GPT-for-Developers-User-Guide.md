@@ -1,4 +1,4 @@
-## Welcome to the Einstein GPT for Developers Pilot
+# Welcome to the Einstein GPT for Developers Pilot
 Congratulations! Your team has been nominated to participate in the Einstein GPT for Developers pilot. We thank you for taking the time to use Einstein GPT for Developers  and provide feedback. Your input will be instrumental in improving the product and user experience. 
 
 
