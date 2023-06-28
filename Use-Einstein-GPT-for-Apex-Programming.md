@@ -1,5 +1,5 @@
 
-##Generate Apex Code
+## Generate Apex Code
 
 Einstein GPT for Developers runs in an Apex file in the VS Code Editor:
 
