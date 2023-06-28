@@ -16,7 +16,14 @@ You’ve successfully received your first code suggestion, but that's just the b
 ## Example Prompts and Responses
 Key to quality code generation is prompt writing. Here’s some tips for improved prompt writing and a selection of sample prompts to start you on your generative AI code assistance journey.
 
-ADD TABLE HERE
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-15e24666-7fff-e697-6d52-6c08de1225b6"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Original Prompt | Improved Prompt</b>
+-- | --
+write Apex code that sorts the list of contacts | write Apex code that sorts the list of contacts alphabetically by last name
+write a function that adds two numbers | write a function that adds two numbers and returns the result
+write an apex method that returns fields for an object. | write an apex method that accepts an SObject and returns a list of its fields.
+</div>
 
 ### Generate Apex code that returns field values for a list of SObjects
 **Prompt**:  “Write an apex method that accepts a List of SObjects and a field name and returns a List of the field values“.
