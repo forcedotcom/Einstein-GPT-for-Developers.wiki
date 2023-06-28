@@ -1,5 +1,3 @@
-**Einstein GPT for Developers User Guide**
-
 * [Einstein GPT for Developers Pilot](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Einstein-GPT-for-Developers-User-Guide)
      * [Welcome](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Einstein-GPT-for-Developers-User-Guide#welcome-to-the-einstein-gpt-for-developers-pilot)
      * [A Reminder About Pilot Software](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Einstein-GPT-for-Developers-User-Guide#a-reminder-about-pilot-software)
