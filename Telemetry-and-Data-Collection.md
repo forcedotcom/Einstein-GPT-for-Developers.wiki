@@ -1,0 +1,5 @@
+Einstein GPT for Developers is currently still under development with a goal to launch Pilot before Dreamforce this year. For this smaller pilot, you’ve contributed your Apex and LWC code and Salesforce organization schema to help train our generative large language model.
+
+Please note that code and entity schema you sent us will not be considered “Customer Data” under your Main Service Agreement (MSA) with Salesforce, but Salesforce will treat it as Confidential Information under your MSA, and not disclose it to other Salesforce customers. Salesforce will use your code and entity schema to develop and train Einstein GPT for Developer Productivity, and by sending you are granting Salesforce a license to use your code for such purposes. You will retain ownership of your code, and Salesforce will retain sole ownership of Einstein GPT for Developer Productivity.
+
+Note that, due to the nature of machine learning, Einstein GPT for Developer Productivity may generate output that resembles code used to train the model. For the avoidance of doubt, neither you nor Salesforce will own output generated for parties other than themselves.
