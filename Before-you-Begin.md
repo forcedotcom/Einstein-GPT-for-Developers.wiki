@@ -57,7 +57,7 @@ For example:
 `}`
 
 ## Show Einstein GPT Feedback Console View
-Before you start Apex code generation, run View: Show GPT Prompt History from the Command Palette  to open the Feedback console. Once opened, you can view a running history of your prompts and associated responses. Use 👍, 👎and comments for each response to provide us feedback about the quality of the generated code. Your feedback during this pilot is key to helping us improve our product.
+Run **View: Show GPT Prompt History** from the Command Palette  to open the Feedback console. Once opened, you can view a running history of your prompts and associated responses. Use 👍, 👎and comments for each response to provide us feedback about the quality of the generated code. Your feedback during this pilot is key to helping us improve our product.
 
 
 <img width="1389" alt="feedback" src="https://github.com/forcedotcom/Einstein-GPT-for-Developers/assets/57969266/e7dbdb03-5abd-45ed-bd74-337146929a6f">
