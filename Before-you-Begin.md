@@ -1,5 +1,5 @@
 ## User Permissions
-For the pilot, Einstein GPT for Developers perms are activated for you in a given Sandbox org or Dev Hub org and your team has been added to a customer GitHub repository. This is the repo from where you can download the latest version of the Einstein GPT for Developers extension, and where you can give us feedback in the form of GitHub issues. 
+For the pilot, Einstein GPT for Developers perms are activated for you in a given Sandbox org or Dev Hub org and your team has been added to a customer GitHub repository. This is the repo from where you can download the latest version of the Einstein GPT for Developers extension, and where you can give us feedback in the form of GitHub issues. check to make sure you have access to this repo. 
 
 ## Install Visual Studio Code
 Skip this section if you already have Visual Studio Code installed on your desktop. If not, go to [code.visualstudio.com](https://code.visualstudio.com/), follow the instructions for your operating system and install VS Code.
