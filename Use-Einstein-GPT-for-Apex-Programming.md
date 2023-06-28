@@ -15,3 +15,51 @@ You’ve successfully received your first code suggestion, but that's just the b
 
 ## Example Prompts and Responses
 Key to quality code generation is prompt writing. Here’s some tips for improved prompt writing and a selection of sample prompts to start you on your generative AI code assistance journey.
+
+ADD TABLE HERE
+
+### Generate Apex code that returns field values for a list of SObjects
+**Prompt**:  “Write an apex method that accepts a List of SObjects and a field name and returns a List of the field values“.
+
+**Response**:
+
+```
+public List<Object> myMethod(List<SObject> records, String fieldName) {
+List<Object> results = new List<Object>();
+
+for (SObject record : records) {
+   results.add(record.get(fieldName));
+}
+   return results;
+}
+
+```
+### Generate Apex code that creates an @invocableMethod that serializes SObject Input
+**Prompt**: “Create an @invocableMethod that JSON serializes each input for. Inputs are SObjects.“
+
+**Response**:
+```
+@InvocableMethod(label='JSON Serialize Request')
+public static List<String> jsonSerialize(List<SObject> inputs) {
+List<String> output = new List<String>();
+for (SObject input : inputs) {
+   output.add(JSON.serialize(input));
+}
+   return output;
+}
+
+
+```
+### Generate Apex code that returns orderItems for a given productName
+
+**Prompt**: “Write an apex method that accepts product name as input and retrieves orderitems filtered on product name”.
+
+**Response**:
+```
+public List<OrderItem> getOrderItemsByProductName(String productName) {
+List<OrderItem> orderItems = [SELECT Description FROM OrderItem WHERE ProductCode = :productName LIMIT 50];
+return orderItems;
+}
+
+```
+
