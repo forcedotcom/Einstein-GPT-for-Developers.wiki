@@ -21,7 +21,7 @@ Key to quality code generation is prompt writing. Here’s some tips for improve
 Original Prompt | Improved Prompt</b>
 -- | --
 write Apex code that sorts the list of contacts | write Apex code that sorts the list of contacts alphabetically by last name
-write a function that adds two numbers | write a function that adds two numbers and returns the result
+write a method that adds two numbers | write a method that adds two numbers and returns the result
 write an apex method that returns fields for an object. | write an apex method that accepts an SObject and returns a list of its fields.
 </div>
 
