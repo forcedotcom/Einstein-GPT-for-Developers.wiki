@@ -28,11 +28,9 @@ To install the extensions:
 1. Launch Visual Studio Code.
 2. Run the **Install from VSIX…** command in the Extensions view command dropdown, or the **Extensions: Install from VSIX** command in the Command Palette and install each .vsix file.
 
-<img width="1349" alt="install_from_vsix_1" src="https://github.com/forcedotcom/Einstein-GPT-for-Developers/assets/57969266/7b90e767-3750-40dd-8fed-c70f49781893">
+![vsix command location](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/install_from_vsix_1.png)
 
-
-
-<img width="1349" alt="install_from_vsix" src="https://github.com/forcedotcom/Einstein-GPT-for-Developers/assets/57969266/2995b772-99ea-4f7f-8b36-4c2fe21fe746">
+![vsix command location](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/install_from_vsix.png)
 
 ## Project Setup
 Einstein GPT for Developers tool is run in the context of a Salesforce org, in Salesforce DX project. To use this tool: 
@@ -60,4 +58,4 @@ For example:
 Run **View: Show GPT Prompt History** from the Command Palette  to open the Feedback console. Once opened, you can view a running history of your prompts and associated responses. Use 👍, 👎and comments for each response to provide us feedback about the quality of the generated code. Your feedback during this pilot is key to helping us improve our product.
 
 
-<img width="1389" alt="feedback" src="https://github.com/forcedotcom/Einstein-GPT-for-Developers/assets/57969266/e7dbdb03-5abd-45ed-bd74-337146929a6f">
+![feedback panel](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/feedback.png)
