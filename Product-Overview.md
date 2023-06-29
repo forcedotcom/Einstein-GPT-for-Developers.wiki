@@ -1,4 +1,5 @@
-Einstein GPT for Developers is an AI powered developer tool that is available as an easy-to-install VS Code extension built using Einstein GPT, Salesforce’s secure, custom AI model. Use the tool to enhance developer productivity by quickly converting natural language to code.
+Einstein GPT for Developers is an AI powered developer tool that is available as an easy-to-install VS Code extension built using Einstein GPT, Salesforce’s secure, custom AI model. Use the tool to enhance developer productivity by quickly generating code using natural language instructions.
+
 
 Einstein GPT for Developers uses Salesforce's trusted, generative AI, CodeGen, to assist you through Salesforce development using expertise that’s learned from anonymized code patterns. It’s designed to increase productivity and provide helpful assistance for complex coding tasks. 
 The long-term goal of AI assisted tooling is to enforce development best practices by providing just-in-time code completion while improving developer productivity. AI assisted tooling also makes it easier for new developers to onboard to the Salesforce Platform.
