@@ -3,7 +3,7 @@
 
 Einstein GPT for Developers runs in an Apex file in the VS Code Editor:
 
-1. Open an existing Apex (`.cls`) file or create one by running the **SFDX: Create Apex Class** command from the Command Palette. You can also use the Org Browser to retrieve an Apex class from org. 
+1. Open an existing Apex (`.cls`) file or create one by running the **SFDX: Create Apex Class** command from the Command Palette. You can also use the Org Browser to retrieve an Apex class from your org. 
 2. Place your cursor on the line in the file where you want the generated code to be placed. 
 3. From the Command Palette run **SFDX:Generate Code with Einstein GPT**.
 4. For your query enter text that describes the code you want to generate. For example “_Write a method that takes an account as a parameter and returns all contacts associated with that account_”. 
