@@ -11,7 +11,7 @@ Einstein GPT for Developers runs in an Apex file in the VS Code Editor:
 
 You’ve successfully received your first code suggestion, but that's just the beginning! Use our example prompts to exercise your code generation muscle and learn how to get the most out of the generative AI tool. 
 
-**Note**: See [Einstein GPT for Developers Quick Start](https://docs.google.com/document/d/1vIDx5d6COEdqW-cT1-OL79G4wga0UazcmqmIhRM49b0/edit#heading=h.nq5m8jj9zim1) if you’d like more information on setting up Einstein GPT in a brand new Salesforce DX project.
+**Note**: See [Create a New Salesforce DX Project for GPT Development](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Create-a-New-Salesforce-DX-Project-for-GPT-Development) if you’d like more information on setting up Einstein GPT in a brand new Salesforce DX project.
 
 ## Example Prompts and Responses
 Key to quality code generation is prompt writing. Here’s some tips for improved prompt writing and a selection of sample prompts to start you on your generative AI code assistance journey.
