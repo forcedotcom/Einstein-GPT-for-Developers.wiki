@@ -65,4 +65,20 @@ return orderItems;
 }
 
 ```
+**Prompt**: Write an Apex trigger to add number of contacts associated with an account.
+
+```
+trigger gptcontacttrigger on Account (after insert, after update) {
+    List<Contact> listContacts = new List<Contact>();
+    
+    for (Account acc : Trigger.new) {
+        List<Contact> listaccContacts = [SELECT Id, Name, AccountId FROM Contact WHERE AccountId = :acc.Id];
+        if (acc.Contacts.size() < listaccContacts.size()) {
+            acc.addError('Not enough contacts');
+        }
+
+    }
+}
+```
+
 
