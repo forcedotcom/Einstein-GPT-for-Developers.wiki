@@ -23,7 +23,6 @@ write a method that adds two numbers | write a method that adds two numbers and 
 write an apex method that returns fields for an object. | write an apex method that accepts an SObject and returns a list of its fields.
 </div>
 
-### Generate Apex code that returns field values for a list of SObjects
 **Prompt**:  “Write an apex method that accepts a List of SObjects and a field name and returns a List of the field values“.
 
 **Response**:
@@ -39,7 +38,7 @@ for (SObject record : records) {
 }
 
 ```
-### Generate Apex code that creates an @invocableMethod that serializes SObject Input
+
 **Prompt**: “Create an @invocableMethod that JSON serializes each input for. Inputs are SObjects.“
 
 **Response**:
@@ -55,7 +54,6 @@ for (SObject input : inputs) {
 
 
 ```
-### Generate Apex code that returns orderItems for a given productName
 
 **Prompt**: “Write an apex method that accepts product name as input and retrieves orderitems filtered on product name”.
 
