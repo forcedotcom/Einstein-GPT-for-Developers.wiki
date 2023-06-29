@@ -50,7 +50,7 @@ For example:
 
 `"edition": "Developer",`
 
-`"features":[“Communities”, “ServiceCloud”, "**EinsteinGPTForDevelopers**"]`
+`"features":[“Communities”, “ServiceCloud”, "EinsteinGPTForDevelopers"]`
 
 `}`
 
