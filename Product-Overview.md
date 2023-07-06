@@ -7,8 +7,6 @@ The long-term goal of AI-assisted tooling is to enforce development best practic
 
 The initial release of this pilot is focused on natural language to Apex code generation. We plan to follow up with LWC code generation and inline code completion in the coming months. In this release, a new command in the VS Code Command Palette generates code from text right inside your editor. This feature, used along with Intellisense, makes Apex development tooling in Visual Studio Code even richer. Familiarity with Visual Studio Code is assumed.
 
-This guide shows you how to set up the Einstein GPT extension in Visual Studio Code, and generate your first lines of code using AI. We’ll also walk you through some sample prompts and responses and share some troubleshooting tips.
-
 ## About Trusted Generative AI at Salesforce
 Salesforce’s Einstein GPT solutions are designed, developed, and delivered based on five principles for trusted generative AI.
 
