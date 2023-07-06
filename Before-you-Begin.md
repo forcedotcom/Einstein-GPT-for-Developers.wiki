@@ -33,7 +33,7 @@ To install the extensions:
 ![vsix command location](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/install_from_vsix.png)
 
 
-3. Check the the extension is installed.
+3. Confirm that the extension is installed.
 
 ![vsix command location](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/installed_from_vsix.png)
 
