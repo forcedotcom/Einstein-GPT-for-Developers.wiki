@@ -5,7 +5,7 @@ Einstein GPT for Developers is an AI-assisted tooling that is available as an ea
 
 **What data has Einstein GPT for Developers been trained on?**
 
-Einstein GPT for Developers uses Salesforce’s trusted, generative AI, CodeGen, to assist you through Salesforce development. CodeGen uses expertise that’s learned from anonymized code patterns.
+Einstein GPT for Developers uses Salesforce’s trusted generative AI, CodeGen, to assist you through Salesforce development. CodeGen uses expertise that’s learned from anonymized code patterns.
 
 **Where can I learn more about Einstein GPT for Developers Privacy and Data Protection?**
 
