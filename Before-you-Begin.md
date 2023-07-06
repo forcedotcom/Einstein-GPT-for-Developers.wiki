@@ -21,12 +21,12 @@ Download and install these three files.
 `* salesforcedx-vscode-apex-<version>.vsix`
 
 
-**Note**: If you don’t have a GitHub account, it’s easy (and free) to [sign up for one](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
+**Note:** If you don’t have a GitHub account, it’s easy (and free) to [sign up for one](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 
 To install the extensions:
 
 1. Launch Visual Studio Code.
-2. Run the **Install from VSIX…** command in the Extensions view command dropdown, or the **Extensions: Install from VSIX** command in the Command Palette and install each .vsix file.
+2. Run the **Install from VSIX…** command in the Extensions view command dropdown, or run the **Extensions: Install from VSIX** command in the Command Palette, and install each .vsix file.
 
 ![vsix command location](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/install_from_vsix_1.png)
 
@@ -55,7 +55,7 @@ For example:
 `}`
 
 ## Show Einstein GPT Feedback Console View
-Run **View: Show GPT Prompt History** from the Command Palette  to open the Feedback console. Once opened, you can view a running history of your prompts and associated responses. Use 👍, 👎and comments for each response to provide us feedback about the quality of the generated code. Your feedback during this pilot is key to helping us improve AI model quality and overall product.
+Run **View: Show GPT Prompt History** from the Command Palette to open the Feedback console. When opened, you can view a running history of your prompts and associated responses. Use 👍, 👎, and comments for each response to provide us feedback about the quality of the generated code. Your feedback during this pilot is key to helping us improve AI model quality and overall product.
 
 
 ![feedback panel](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/feedback.png)
