@@ -1,5 +1,5 @@
 ## User Permissions
-For the pilot, Einstein GPT for Developers perms are activated for you in a given Sandbox org or Dev Hub org and your team has been added to a customer GitHub repository. This is the repo from where you can download the latest version of the Einstein GPT for Developers extension, and where you can give us feedback in the form of GitHub issues. If you’re seeing this, your GitHub team has been added to the repo.
+For the pilot, Einstein GPT for Developers permissions are activated for you in a given sandbox or Dev Hub org. Your team has been added to a customer GitHub repository, which is where you can download the latest version of the Einstein GPT for Developers extension, and where you can give us feedback in the form of GitHub issues.
 
 ## Install Visual Studio Code
 Skip this section if you already have Visual Studio Code installed on your desktop. If not, go to [code.visualstudio.com](https://code.visualstudio.com/), follow the instructions for your operating system and install VS Code.
@@ -10,9 +10,9 @@ Skip this section if you already have Visual Studio Code installed on your deskt
 Skip this section if you already have Salesforce CLI installed on your desktop. If not, go to [Salesforce CLI](https://developer.salesforce.com/tools/sfdxcli), follow the instructions for your operating system and install Salesforce CLI.
 
 ## Install Einstein GPT for Developers Extensions
-Einstein GPT for Developers can be downloaded as three VS Code extension files, available from this private GitHub repository. If you’re seeing this, your GitHub team has been added to the repo. During this pilot, you can download the latest versions of these extensions from [here](https://github.com/forcedotcom/Einstein-GPT-for-Developers/releases/latest). Scroll down to **Assets** to see the vsixes.
+Einstein GPT for Developers can be downloaded as three VS Code extension files, available from this private GitHub repository. If you see this repo, your GitHub team has been added to it. During this pilot, you can download the latest versions of these extensions from [this GitHub repo](https://github.com/forcedotcom/Einstein-GPT-for-Developers/releases/latest). To see the vsixes, scroll down to **Assets**.
 
-Download and install all 3 of these files:
+Download and install these three files.
 
 `* salesforcedx-einstein-gpt-<version>.vsix `
 
