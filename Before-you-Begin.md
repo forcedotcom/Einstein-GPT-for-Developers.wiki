@@ -32,6 +32,11 @@ To install the extensions:
 
 ![vsix command location](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/install_from_vsix.png)
 
+
+3. Check the the extension is installed.
+
+![vsix command location](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/installed_from_vsix.png)
+
 ## Project Setup
 The Einstein GPT for Developers tool is run in the context of a Salesforce org, in Salesforce DX project. To use this tool: 
 
