@@ -5,20 +5,20 @@ Einstein GPT for Developers uses Salesforce’s trusted, generative AI, CodeGen,
 
 The long-term goal of AI-assisted tooling is to enforce development best practices by providing just-in-time code completion while improving developer productivity. AI-assisted tooling also makes it easier for new developers to onboard to the Salesforce Platform.
 
-The initial release of this pilot is focused on natural language to Apex code generation. We plan to follow up with LWC code generation and inline code completion in the coming months. In this release, a new command in the VS Code Command Palette generates code from text right inside your editor. This feature, used along with Intellisense, makes Apex development tooling in Visual Studio Code even richer. Familiarity with Visual Studio Code is assumed.
+The initial release of this pilot focuses on natural language to Apex code generation. We plan to follow up with LWC code generation and inline code completion in the coming months. In this release, a new command in the VS Code Command Palette generates code from text right inside your editor. This feature, used along with Intellisense, makes Apex development tooling in Visual Studio Code even richer. Familiarity with Visual Studio Code is assumed.
 
 ## About Trusted Generative AI at Salesforce
 Salesforce’s Einstein GPT solutions are designed, developed, and delivered based on five principles for trusted generative AI.
 
 **Accuracy**: We prioritize accuracy, precision, and recall in our models, and we back our model outputs up with explanations and sources whenever possible. We recommend that a human check model output before sharing with end users. 
 
-**Safety**: We work to mitigate bias, toxicity, and harmful outputs in our models using industry-leading techniques. We protect the privacy of personally identifiable information (PII) in our data by adding guardrails around this data. 
+**Safety:** We work to mitigate bias, toxicity, and harmful outputs in our models using industry-leading techniques. We protect the privacy of personally identifiable information (PII) in our data by adding guardrails around this data. 
 
-**Honesty**: We ensure that the data we use in our models respects data provenance and we have consent to use the data.  
+**Honesty:** We ensure that the data we use in our models respects data provenance and we that have consent to use the data.  
 
-**Empowerment**: Whenever possible, we design models to include human involvement as part of the workflow. 
+**Empowerment:** Whenever possible, we design models to include human involvement as part of the workflow. 
 
-**Sustainability**: We strive towards building right-sized models that prioritize accuracy and reducing our carbon footprint.  
+**Sustainability:** We strive to build right-sized models that prioritize accuracy and to reduce our carbon footprint.
 
 Learn more at [Salesforce AI Research: Trusted AI](https://www.salesforceairesearch.com/trusted-ai).
 
