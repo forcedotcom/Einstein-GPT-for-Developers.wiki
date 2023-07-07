@@ -14,12 +14,11 @@ Einstein GPT for Developers can be downloaded as three VS Code extension files, 
 
 Download and install these three files.
 
+`* salesforcedx-vscode-core-<version>.vsix`
+
+`* salesforcedx-vscode-apex-<version>.vsix` and
+
 `* salesforcedx-einstein-gpt-<version>.vsix `
-
-`* salesforcedx-vscode-core-<version>.vsix and`
-
-`* salesforcedx-vscode-apex-<version>.vsix`
-
 
 **Note:** If you don’t have a GitHub account, it’s easy (and free) to [sign up for one](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 
