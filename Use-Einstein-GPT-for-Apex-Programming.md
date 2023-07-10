@@ -85,8 +85,19 @@ trigger gptcontacttrigger on Account (after insert, after update) {
 ## Edit a Prompt and Regenerate Output 
 
 A well designed prompt is key to getting a good response from Einstein GPT. We encourage you to modify your prompts until you get Apex code that helps you complete your task at hand. For example, the prompt, "_Write code to provide the ability to update the FirstName for a list of users_" generates the following response:
-    
-```
+
+<pre>
+public with sharing class AccountService {
+  public Account createAccount( String accountName, String accountNumber, String tickerSymbol ) {
+    Account newAcct = new Account(
+      Name = accountName,
+      AccountNumber = accountNumber,
+      TickerSymbol = accountNumber
+    );
+    return newAcct;
+  }    
+
+<b>
 // Function to update the FirstName for a list of users
 public static List<User> updateFirstName(List<User> users, String newFirstName) {
         for (User u : users) {
@@ -96,7 +107,8 @@ public static List<User> updateFirstName(List<User> users, String newFirstName) 
         }
         return users;
  }
-```
+<b>
+</pre>
 
 
 This response is good, but you can make an edit to generate reusable code by creating a method. 
@@ -104,7 +116,18 @@ This response is good, but you can make an edit to generate reusable code by cre
 Click **Retry** and edit the prompt for a more specific output. Update the prompt to say, "_Write code to provide the ability to update the FirstName for a list of users as a method_". The new response is – 
 
 
-```
+<pre>
+public with sharing class AccountService {
+  public Account createAccount( String accountName, String accountNumber, String tickerSymbol ) {
+    Account newAcct = new Account(
+      Name = accountName,
+      AccountNumber = accountNumber,
+      TickerSymbol = accountNumber
+    );
+    return newAcct;
+  }
+
+<b>
     //This is a method that allows updating the FirstName for a list of users
     public static void updateFirstName(List<User> users) {
         for (User usr : users) {
@@ -113,5 +136,6 @@ Click **Retry** and edit the prompt for a more specific output. Update the promp
             }
         }
     }
-```
+<b>
+</pre>
 Click **Accept** if you like this output or **Retry** again to update your prompt and regenerate a new output. 
