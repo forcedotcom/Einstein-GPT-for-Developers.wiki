@@ -36,6 +36,11 @@ To install the extensions:
 
 ![vsix command location](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/installed_from_vsix.png)
 
+
+**Note:** To get the best performance from the pilot version of the Einstein GPT for Developers extension, we recommend that you uninstall the Salesforce Extension Pack. This will improve extension performance and improve latency issues that you might otherwise encounter.
+
+
+
 ## Project Setup
 The Einstein GPT for Developers tool is run in the context of a Salesforce org, in Salesforce DX project. To use this tool: 
 
