@@ -59,7 +59,7 @@ For example:
 `}`
 
 ## Show Einstein GPT Feedback Console View
-Run **View: Show GPT Prompt History** from the Command Palette to open the Feedback console. When opened, you can view a running history of your prompts and associated responses. Use 👍, 👎, and comments for each response to provide us feedback about the quality of the generated code. Your feedback during this pilot is key to helping us improve AI model quality and overall product.
+Run **SFDX: Show GPT Prompt History** from the Command Palette to open the Feedback console. When opened, you can view a running history of your prompts and associated responses. Use 👍, 👎, and comments for each response to provide us feedback about the quality of the generated code. Your feedback during this pilot is key to helping us improve AI model quality and overall product.
 
 
 ![feedback panel](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/feedback.png)
