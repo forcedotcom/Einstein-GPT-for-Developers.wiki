@@ -142,4 +142,4 @@ Click **Accept** if you like this output or **Retry** again to update your promp
 
 ## Code Quality Improvement
 
-Our model is currently being trained and can sometimes generate sub-optimal responses. Your feedback during this pilot is critical to improving code quality. We strongly encourage you to let us know when you see examples of less optimal code, so that we can continue to improve generated responses. Meanwhile you can use tools such as [Salesforce Code Analyzer](https://forcedotcom.github.io/sfdx-scanner/) to ensure the quality of the generated code.
+Our model is currently being trained and can sometimes generate sub-optimal responses. Your feedback during this pilot is critical to improving code quality. We strongly encourage you to let us know when you see examples of less optimal code, so that we can continue to improve generated responses. Meanwhile you can use tools such as [Salesforce Code Analyzer](https://forcedotcom.github.io/sfdx-scanner/) to ensure the quality of your generated code.
