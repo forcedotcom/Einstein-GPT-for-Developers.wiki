@@ -9,7 +9,7 @@ Einstein GPT for Developers runs in an Apex file in the VS Code Editor.
 4. For your query, enter text that describes the code that you want to generate. For example, “_Write a method that takes an account as a parameter and returns all contacts associated with that account_.” 
 5. **Accept**, **Try Again**, or **Clear** the code that Einstein GPT generates.
 
-You successfully received your first code suggestion, but that is just the beginning! Use our example prompts to exercise your code generation muscle and learn how to get the most out of the generative AI tool. 
+You successfully received your first code suggestion, but that is just the beginning! Use our example prompts to exercise your code generation muscle and learn how to get the most out of the generative AI tool.
 
 ## Example Prompts and Responses
 Prompt writing is key to quality code generation. Here’s some tips for improved prompt writing and a selection of sample prompts to start you on your generative AI code assistance journey.
@@ -139,3 +139,7 @@ public with sharing class AccountService {
 <b>
 </pre>
 Click **Accept** if you like this output or **Retry** again to update your prompt and regenerate a new output. 
+
+## Code Quality Improvement
+
+Our model is currently being trained and can sometimes generate sub-optimal responses. Your feedback during this pilot is critical to improving code quality. We strongly encourage you to let us know when you see examples of less optimal code, so that we can continue to improve generated responses. Meanwhile you can use tools such as [Salesforce Code Analyzer](https://forcedotcom.github.io/sfdx-scanner/) to ensure the quality of the generated code.
