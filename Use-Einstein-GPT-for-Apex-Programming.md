@@ -24,19 +24,27 @@ Write an apex method that returns fields for an object. | Write an apex method t
 
 <br>
 
-**Prompt:**  Write an apex method that accepts a List of SObjects and a field name and returns a List of the field values.
+**Prompt:**  Write an apex method that accepts a List of SObjects and a field name and returns a Set of non null field values.
 
 **Response:**
 
 ```
-public List<Object> myMethod(List<SObject> records, String fieldName) {
-List<Object> results = new List<Object>();
+public Set<Object> getFieldValues(List<SObject> records, String fieldName) {
+    Set<Object> fieldValues = new Set<Object>();
+    
+    for (SObject record : records) {
+      try {
+        Object fieldValue = record.get(fieldName);
+        if (fieldValue != null) {
+          fieldValues.add(fieldValue);
+        }
+      } catch (Exception e) {
+        // Do nothing, just skip the record
+      }
+    }
+    return fieldValues;
+  }
 
-for (SObject record : records) {
-   results.add(record.get(fieldName));
-}
-   return results;
-}
 
 ```
 
