@@ -1,5 +1,5 @@
 ## User Permissions
-For the pilot, Einstein GPT for Developers permissions are activated for you in a given sandbox or Dev Hub org. Your team has been added to a customer GitHub repository, which is where you can download the latest version of the Einstein GPT for Developers extension, and where you can give us feedback in the form of GitHub issues.
+For the pilot, Einstein GPT for Developers permissions are activated for you in a given sandbox or Dev Hub org. Your team has been added to this GitHub repository, which is where you can download the latest version of the Einstein GPT for Developers extension, and where you can give us feedback through Github Issues and Discussions.
 
 ## Install Visual Studio Code
 Skip this section if you already have Visual Studio Code installed on your desktop. If not, go to [code.visualstudio.com](https://code.visualstudio.com/), follow the instructions for your operating system, and install VS Code.
