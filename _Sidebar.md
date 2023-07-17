@@ -18,7 +18,7 @@
      * [Generate Apex Code](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Use-Einstein-GPT-for-Apex-Programming#generate-apex-code)
      * [Example Prompts and Responses](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Use-Einstein-GPT-for-Apex-Programming#example-prompts-and-responses)
      * [Edit a Prompt and Regenerate Output](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Use-Einstein-GPT-for-Apex-Programming#edit-a-prompt-and-regenerate-output)
-     * [Code Quality Improvement](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Use-Einstein-GPT-for-Apex-Programming#code-quality-improvement)
+     * [Generated Code Quality Feedback](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Use-Einstein-GPT-for-Apex-Programming#generated-code-quality-feedback)
 * [Create a New Salesforce DX Project for GPT Development](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Create-a-New-Salesforce-DX-Project-for-GPT-Development)
 * [Troubleshooting Einstein GPT Responses](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Troubleshooting-Einstein-GPT-Responses)
 * [FAQ](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/FAQ)
