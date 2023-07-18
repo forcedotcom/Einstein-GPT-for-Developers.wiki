@@ -24,43 +24,45 @@ Write an apex method that returns fields for an object. | Write an apex method t
 
 <br>
 
-**Prompt:**  Write an apex method that accepts a List of SObjects and a field name and returns a Set of non null field values.
+**Prompt:**  Write an apex method that accepts a List of sObjects and a field name and returns a Set of non null field values.
 
 **Response:**
 
 ```
-public Set<Object> getFieldValues(List<SObject> records, String fieldName) {
-    Set<Object> fieldValues = new Set<Object>();
-    
-    for (SObject record : records) {
-      try {
-        Object fieldValue = record.get(fieldName);
-        if (fieldValue != null) {
-          fieldValues.add(fieldValue);
+public Set<String> getFieldValues(List<sObject> records, String fieldName) {
+        Set<String> fieldValues = new Set<String>();
+        
+        for (sObject record : records) {
+            try {
+                Object fieldValue = record.get(fieldName);
+                if (fieldValue != null) {
+                    fieldValues.add((String) fieldValue);
+                }
+            } catch (Exception e) {
+                system.debug('Error: ' + e.getMessage());
+            }
         }
-      } catch (Exception e) {
-        // Do nothing, just skip the record
-      }
+        return fieldValues;
     }
-    return fieldValues;
-  }
 
 
 ```
 
-**Prompt:** Create an `@invocableMethod` that `JSON` serializes each input for. Inputs are SObjects.
+**Prompt:** Create an @invocable method that serializes an input list of sObjects and returns JSON.
 
 **Response:**
 ```
-@InvocableMethod(label='JSON Serialize Request')
-public static List<String> jsonSerialize(List<SObject> inputs) {
-List<String> output = new List<String>();
-for (SObject input : inputs) {
-   output.add(JSON.serialize(input));
-}
-   return output;
-}
-
+@InvocableMethod(label='Create Account' description='Creates a new account with the specified name, number and symbol.' category='Account')
+    public static List<String> createAccounts(List<Account> accounts) {
+        List<String> response = new List<String>();
+        
+        for (Account account : accounts) {
+            String jsonAccount = JSON.serialize(account);
+            response.add(jsonAccount);
+        }
+        
+        return response;
+    }
 
 ```
 
