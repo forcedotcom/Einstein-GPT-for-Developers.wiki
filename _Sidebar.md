@@ -3,6 +3,7 @@
      * [A Reminder About Pilot Software](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Einstein-GPT-for-Developers-User-Guide#a-reminder-about-pilot-software)
 
 * [Product Overview](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Product-Overview)
+     * [Current Capabilities](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Product-Overview#current-capabilities)
      * [About Trusted Generative AI at Salesforce](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Product-Overview#about-trusted-generative-ai-at-salesforce)
      * [About the CodeGen Model](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Product-Overview#about-the-codegen-model)
 
