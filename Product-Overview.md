@@ -1,11 +1,11 @@
-Einstein GPT for Developers is an AI-powered developer tool that is available as an easy-to-install VS Code extension built using Einstein GPT, Salesforce’s secure, custom AI model. Use the tool to enhance developer productivity by quickly generating code using natural language instructions.
+Einstein GPT for Developers is an AI-powered developer tool that is available as an easy-to-install VS Code extension built using CodeGen, Salesforce’s secure, custom AI model. Use the tool to enhance developer productivity by quickly generating code using natural language instructions.
 
 
-Einstein GPT for Developers uses Salesforce’s trusted, generative AI model, CodeGen, to assist you throughout the Salesforce development process with expertise learned from anonymized code patterns. The long-term goals of our suite of AI-powered developer tools are to increase productivity and provide helpful assistance for complex coding tasks. We aim to enforce development best practices with our code generation and just-in-time code completion features eventually. AI-assisted tooling will also make it easier for new developers to onboard to the Salesforce Platform.
+Einstein GPT for Developers assists you throughout the Salesforce development process with expertise learned from anonymized code patterns. The long-term goals of our suite of AI-powered developer tools are to increase productivity and provide helpful assistance for complex coding tasks. We aim to enforce development best practices with our code generation and just-in-time code completion features eventually. AI-assisted tooling will also make it easier for new developers to onboard to the Salesforce Platform.
 
 
 ## Current Capabilities
-The initial release of this pilot focuses on **natural language to Apex code generation**. This feature, used along with Intellisense, makes Apex development tooling in Visual Studio Code even richer. Familiarity with Visual Studio Code is assumed.
+The initial release of this pilot focuses on **natural language to Apex code generation**. This feature, used along with IntelliSense, makes Apex development tooling in Visual Studio Code even richer. Familiarity with Visual Studio Code is assumed.
 
 At this point of time, the Einstein GPT for Devs extension can:
 
@@ -35,6 +35,6 @@ Salesforce’s Einstein GPT solutions are designed, developed, and delivered bas
 Learn more at [Salesforce AI Research: Trusted AI](https://www.salesforceairesearch.com/trusted-ai).
 
 ## About the CodeGen Model
-CodeGen is a powerful language model capable of generating text and code. The release of CodeGen 1.0 as an open-source project in 2022 could generate code in six different programming languages. Since then, the CodeGen model, integrated into DeveloperGPT and FlowGPT, has been re-trained and fine-tuned to address specific Salesforce use cases, including Apex and LWC. This refinement significantly enhances the model’s ability to customize and tailor Salesforce solutions.
+CodeGen is a powerful language model capable of generating text and code. The release of CodeGen 1.0 as an open-source project in 2022 could generate code in six different programming languages. Since then, the CodeGen model, integrated into Developer GPT and Flow GPT, has been re-trained and fine-tuned to address specific Salesforce use cases, including Apex and LWC. This refinement significantly enhances the model’s ability to customize and tailor Salesforce solutions.
 
 
