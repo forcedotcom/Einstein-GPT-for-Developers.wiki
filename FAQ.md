@@ -17,8 +17,8 @@ Make sure that you followed the [Install Einstein GPT for Developers Extensions]
 
 **Will my code ever be shared outside of my development environment?**
 
-In short, no! Salesforce treats your code as Confidential Information under your Main Service Agreement (MSA) and doesn't disclose it to other Salesforce customers or outside of Salesforce. We’ll use your code and entity schema to develop and train Einstein GPT for Developers. Due to the nature of machine learning, Einstein GPT for Devs can generate output that resembles code used to train the model.
+In short, no! Salesforce treats your code as confidential information under your Main Service Agreement (MSA) and doesn't disclose it to other Salesforce customers or anyone outside of Salesforce. Your code and entity schema may be used to improve Einstein GPT for Developers and train CodeGen. Due to the nature of machine learning, Einstein GPT for Devs can generate output that resembles code that was used to train the model.
 
 **I still have some security concerns, what if my code contains proprietary info?**
 
-Before using any code to label or build models, the research team scrubs all personally identifiable information (PII) and secrets info from the code. This information includes names, company names, phone numbers, address, and hard-coded API tokens. The data is encrypted at rest using customer-managed encryption keys. For more information see [Customer-managed encryption keys (CMEK)](https://cloud.google.com/kms/docs/cmek). We also ensure that only Salesforce employees handle your code, and not contractors .
+Before using any code to label or build models, the research team scrubs all personally identifiable information (PII) and secrets info from the code. This information includes names, company names, phone numbers, address, and hard-coded API tokens. The data is encrypted at rest using customer-managed encryption keys. For more information see [Customer-managed encryption keys (CMEK)](https://cloud.google.com/kms/docs/cmek). We also ensure that only Salesforce employees handle your code, and not contractors.
