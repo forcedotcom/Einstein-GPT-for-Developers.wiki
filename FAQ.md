@@ -13,7 +13,7 @@ See [Salesforce’s Trusted AI](https://www.salesforceairesearch.com/trusted-ai)
 
 **I'm unable to use the Einstein GPT for Developers extension in the IDE**
 
-Make sure that you followed the [Install Einstein GPT for Developers Extensions](https://docs.google.com/document/d/1vIDx5d6COEdqW-cT1-OL79G4wga0UazcmqmIhRM49b0/edit#heading=h.o6puyj63rdm3). If you still need help, log an [issue](https://github.com/forcedotcom/Einstein-GPT-for-Developers/issues). 
+Make sure that you followed the [Install Einstein GPT for Developers Extensions](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Before-you-Begin#install-einstein-gpt-for-developers-extensions). If you still need help, log an [issue](https://github.com/forcedotcom/Einstein-GPT-for-Developers/issues). 
 
 **Will my code ever be shared outside of my development environment?**
 
