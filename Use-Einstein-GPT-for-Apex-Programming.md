@@ -9,6 +9,8 @@ Einstein GPT for Developers runs in an Apex file in the VS Code Editor.
 4. For your query, enter text that describes the code that you want to generate. For example, “_Write a method that takes an account as a parameter and returns all contacts associated with that account_.” 
 5. **Accept**, **Try Again**, or **Clear** the code that Einstein GPT generates.
 
+**Note**: Keyboard shortcut for the **SFDX:Generate Code with Einstein GPT** is **Cmd+R**. in macOS and **Ctrl+R** in Windows and Linux.
+
 You successfully received your first code suggestion, but that is just the beginning! Use our example prompts to exercise your code generation muscle and learn how to get the most out of the generative AI tool.
 
 ## Example Prompts and Responses
