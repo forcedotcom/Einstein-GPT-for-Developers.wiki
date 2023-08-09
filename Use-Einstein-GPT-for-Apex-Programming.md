@@ -16,7 +16,7 @@ You successfully received your first code suggestion, but that is just the begin
 - macOS - **Cmd+R**
 - Windows & Linux - **Ctrl+R**
 
-You may also customize these shortcuts - https://code.visualstudio.com/docs/getstarted/keybindings#_keyboard-shortcuts-editor for more info. 
+You may also customize these shortcuts. See [Keyboard Shortcuts editor](https://code.visualstudio.com/docs/getstarted/keybindings#_keyboard-shortcuts-editor) for more info. 
 
 ## Example Prompts and Responses
 Prompt writing is key to quality code generation. Here’s some tips for improved prompt writing and a selection of sample prompts to start you on your generative AI code assistance journey.
