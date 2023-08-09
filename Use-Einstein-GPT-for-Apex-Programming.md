@@ -5,13 +5,18 @@ Einstein GPT for Developers runs in an Apex file in the VS Code Editor.
 
 1. Open an existing Apex (`.cls`) file, or create one from the command palette by running the **SFDX: Create Apex Class** command. You can also use the Org Browser to retrieve an Apex class from your org. 
 2. Place your cursor on the line in the file where you want the generated code to be placed. 
-3. From the Command Palette, run **SFDX:Generate Code with Einstein GPT**.
+3. From the Command Palette, run **SFDX: Generate Code with Einstein GPT**.
 4. For your query, enter text that describes the code that you want to generate. For example, “_Write a method that takes an account as a parameter and returns all contacts associated with that account_.” 
 5. **Accept**, **Try Again**, or **Clear** the code that Einstein GPT generates.
 
-**Note**: Keyboard shortcut for the **SFDX:Generate Code with Einstein GPT** is **Cmd+R**. in macOS and **Ctrl+R** in Windows and Linux.
-
 You successfully received your first code suggestion, but that is just the beginning! Use our example prompts to exercise your code generation muscle and learn how to get the most out of the generative AI tool.
+
+**Note**: You can also access the **SFDX: Generate Code with Einstein GPT** command through hotkeys. Keyboard shortcuts are the following across environments:
+
+- macOS - **Cmd+R**
+- Windows & Linux - **Ctrl+R**
+
+You may also customize these shortcuts - https://code.visualstudio.com/docs/getstarted/keybindings#_keyboard-shortcuts-editor for more info. 
 
 ## Example Prompts and Responses
 Prompt writing is key to quality code generation. Here’s some tips for improved prompt writing and a selection of sample prompts to start you on your generative AI code assistance journey.
