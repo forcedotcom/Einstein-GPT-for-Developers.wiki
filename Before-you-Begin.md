@@ -10,15 +10,9 @@ Skip this section if you already have Visual Studio Code installed on your deskt
 Skip this section if you already have Salesforce CLI installed on your desktop. If not, go to [Salesforce CLI](https://developer.salesforce.com/tools/sfdxcli), follow the instructions for your operating system and install Salesforce CLI.
 
 ## Install Einstein GPT for Developers Extensions
-Einstein GPT for Developers can be downloaded as three VS Code extension files, available from this private GitHub repository. If you see this repo, your GitHub team has been added to it. During this pilot, you can download the latest versions of these extensions from [this GitHub repo](https://github.com/forcedotcom/Einstein-GPT-for-Developers/releases/latest). To see the vsixes, scroll down to **Assets**.
+Einstein GPT for Developers can be downloaded as a VS Code extension file, available from this private GitHub repository. If you see this repo, your GitHub team has been added to it. During this pilot, you can download the latest versions of these extensions from [this GitHub repo](https://github.com/forcedotcom/Einstein-GPT-for-Developers/releases/latest). To see the VSIX files, scroll down to **Assets**.
 
-Download and install these three files.
-
-`* salesforcedx-vscode-core-<version>.vsix`
-
-`* salesforcedx-vscode-apex-<version>.vsix` and
-
-`* salesforcedx-einstein-gpt-<version>.vsix `
+Download and install only the file `salesforcedx-einstein-gpt-<version>.vsix`
 
 **Note:** If you don’t have a GitHub account, it’s easy (and free) to [sign up for one](https://github.com/join?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home).
 
