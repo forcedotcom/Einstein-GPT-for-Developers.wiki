@@ -1,4 +1,4 @@
 
+![Einstein](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/einstein.jpeg) 
 
-| ![Einstein](https://github.com/forcedotcom/Einstein-GPT-for-Developers/blob/main/images/einstein.jpeg)  | Welcome to the [Einstein GPT For Developers User Guide](https://github.com/forcedotcom/Einstein-GPT-for-Developers/wiki/Einstein-GPT-for-Developers-User-Guide)! This is the home of pilot documentation for Einstein GPT for Developers. We are excited for you to try our product and are eager to hear your feedback.  |
-|---|---|
+Welcome to Einstein For Developers (Beta)! We are excited for you to try our product and are eager to hear your feedback. Head over to [Einstein for Developers documentation](https://developer.salesforce.com/tools/vscode/en/einstein/einstein-overview) to learn how to get started. 
