@@ -10,7 +10,7 @@ This usually means that Windows can't find the PowerShell executable. This is ca
 2. In the System Properties window, click the "Environment Variables" button near the bottom.
 3.In the Environment Variables window, under "System variables" or "User variables" (depending on whether you want to make the change globally or for just your user), find the variable named "Path" and click "Edit".
 4. In the Edit Environment Variable window, click "New", then paste the following:
-%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\
+`%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\`
 5. Click "OK" on all windows to save your changes.
 6. Restart your computer for the changes to take effect.
 
