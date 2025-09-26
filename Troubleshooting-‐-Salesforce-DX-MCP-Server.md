@@ -1,6 +1,6 @@
-Agentforce for Developers automatically configures the Salesforce DX MCP server. While doing so, Agentforce for Developers attempts to find a Node.js executable that is v20 or later. If it cannot, Agentforce for Developers will issue an error and simply put "node" or "npx" in the `command` property. 
+Agentforce for Developers automatically configures the Salesforce DX MCP server. While doing so, Agentforce for Developers attempts to find a Node.js executable that is v20 or later. If it cannot, Agentforce for Developers will issue an error and simply put "npx" in the `command` property. 
 
-To get things working, download and install [Node.js](https://nodejs.org/en/download) v20 or newer. Open the Dev Agent MCP Servers view in Agentforce for Developers and click "Configure MCP Servers". In the `a4d_mcp_settings.json` file that opens, place the path to your node executable (eg. `/Users/myusername/.nvm/versions/node/v20.18.0/bin/node`) in the `command` property of the `https://github.com/salesforcecli/mcp` configuration.
+To get things working, download and install [Node.js](https://nodejs.org/en/download) v20 or newer. Open the Dev Agent MCP Servers view in Agentforce for Developers and click "Configure MCP Servers". In the `a4d_mcp_settings.json` file that opens, place the path to your `npx` executable (eg. `/Users/myusername/.nvm/versions/node/v20.18.0/bin/npx`) in the `command` property of the `https://github.com/salesforcecli/mcp` configuration.
 
 For example:
 ```
@@ -9,9 +9,10 @@ For example:
       "disabled": false,
       "timeout": 600,
       "type": "stdio",
-      "command": "/Users/myusername/.nvm/versions/node/v20.18.0/bin/node",
+      "command": "/Users/myusername/.nvm/versions/node/v20.18.0/bin/npx",
       "args": [
-        "/Users/myusername/Library/Application Support/Code/User/globalStorage/salesforce.salesforcedx-einstein-gpt/MCP/a4d-mcp-wrapper.js",
+        "--prefer-offline",
+        "-y",
         "@salesforce/mcp@latest",
         "--orgs",
         "ALLOW_ALL_ORGS",
