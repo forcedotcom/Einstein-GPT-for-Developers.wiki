@@ -1,8 +1,26 @@
-Agentforce for Developers (A4D) automatically configures the Salesforce DX MCP server. While doing so, A4D attempts to find a Node.js executable that is v20 or later. If it cannot, A4D will issue an error and simply put "npx" in the `command` property. 
+# Node.js Configuration for Salesforce DX MCP Server
 
-To get things working, download and install [Node.js](https://nodejs.org/en/download) v20 or newer. Open the Dev Agent MCP Servers view in A4D and click "Configure MCP Servers". In the `a4d_mcp_settings.json` file that opens, place the path to your `npx` executable (eg. `/Users/myusername/.nvm/versions/node/v20.18.0/bin/npx`) in the `command` property of the `https://github.com/salesforcecli/mcp` configuration.
 
-For example:
+Agentforce for Developers automatically configures the Salesforce DX MCP server. During setup, Agentforce for Developers attempts to locate a `Node.js` executable that is version 20 or later. If it cannot find a compatible version, Agentforce for Developers issues an error and defaults to "npx" in the command property.
+
+
+## Configure Node.js for MCP Server
+To resolve Node.js configuration issues:
+
+1. Download and install Node.js version 20 or newer from the official [Node.js](https://nodejs.org/en/download) website.
+2. Open the Dev Agent MCP Servers view in Agentforce for Developers.
+3. Click Configure MCP Servers.
+4. In the `a4d_mcp_settings.json` file that opens, update the command property with the full path to your npx executable.
+      
+
+### Example path formats
+
+**macOS/Linux**: `/Users/myusername/.nvm/versions/node/v20.18.0/bin/npx`
+
+**Windows**: `C:\Program Files\nodejs\npx.cmd`
+
+
+## Configuration Example
 ```
 ...
     "https://github.com/salesforcecli/mcp": {
