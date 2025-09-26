@@ -17,7 +17,7 @@ To resolve Node.js configuration issues:
 
 **macOS/Linux**: `/Users/myusername/.nvm/versions/node/v20.18.0/bin/npx`
 
-**Windows**: `C:\Program Files\nodejs\npx.cmd`
+**Windows**: `C:\Progra~1\nodejs\npx.cmd`
 
 
 ## Configuration Example
@@ -52,7 +52,7 @@ To resolve Node.js configuration issues:
       "command": "cmd",
       "args": [
         "/c",
-        "C:\\Program Files\\nodejs\\npx.cmd",
+        "C:\\Progra~1\\nodejs\\npx.cmd",
         "-y",
         "@salesforce/mcp@latest",
         "--orgs",
