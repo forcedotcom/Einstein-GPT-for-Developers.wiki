@@ -1,7 +1,7 @@
 # Node.js Configuration for Salesforce DX MCP Server
 
 
-Agentforce for Developers automatically configures the Salesforce DX MCP server. During setup, Agentforce for Developers attempts to locate a `Node.js` executable that is version 20 or later. If it cannot find a compatible version, Agentforce for Developers issues an error and defaults to "npx" in the command property.
+Agentforce for Developers automatically configures the Salesforce DX MCP server. During setup, Agentforce for Developers attempts to locate a `Node.js` executable that is version 20 or later. If it cannot find a compatible version, Agentforce for Developers issues an error and defaults to "npx" in the command.
 
 
 ## Configure Node.js for MCP Server
@@ -10,7 +10,7 @@ To resolve Node.js configuration issues:
 1. Download and install Node.js version 20 or newer from the official [Node.js](https://nodejs.org/en/download) website.
 2. Open the Dev Agent MCP Servers view in Agentforce for Developers.
 3. Click Configure MCP Servers.
-4. In the `a4d_mcp_settings.json` file that opens, update the command property with the full path to your npx executable.
+4. In the `a4d_mcp_settings.json` file that opens, update the command with the full path to your npx executable.
       
 
 ### Example path formats
@@ -21,6 +21,8 @@ To resolve Node.js configuration issues:
 
 
 ## Configuration Example
+
+**macOS/Linux**:
 ```
 ...
     "https://github.com/salesforcecli/mcp": {
@@ -29,6 +31,28 @@ To resolve Node.js configuration issues:
       "type": "stdio",
       "command": "/Users/myusername/.nvm/versions/node/v20.18.0/bin/npx",
       "args": [
+        "-y",
+        "@salesforce/mcp@latest",
+        "--orgs",
+        "ALLOW_ALL_ORGS",
+        "--tools",
+        "get_username,deploy_metadata,retrieve_metadata,run_apex_test,run_soql_query,guide_lwc_development,orchestrate_lwc_component_creation,guide_lwc_accessibility,create_lwc_component,assign_permission_set,list_all_orgs,list_devops_center_projects,list_devops_center_work_items,create_devops_center_pull_request,promote_devops_center_work_item,commit_devops_center_work_item,check_devops_center_commit_status,checkout_devops_center_work_item,run_code_analyzer,describe_code_analyzer_rule,detect_devops_center_merge_conflict,resolve_devops_center_merge_conflict"
+      ]
+    }
+...
+```
+
+**Windows**:
+```
+...
+    "https://github.com/salesforcecli/mcp": {
+      "disabled": false,
+      "timeout": 600,
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "C:\\Program Files\\nodejs\\npx.cmd",
         "-y",
         "@salesforce/mcp@latest",
         "--orgs",
