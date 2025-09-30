@@ -75,4 +75,5 @@ Sometimes, custom edits to the DX server configuration can cause unexpected beha
 - Delete this entry. (Be sure to maintain valid JSON formatting.) and save the file.
 - Reload VS Code: press `Ctrl/Cmd+Shift+P` → `Developer: Reload Window`.
 - Confirm that the DX server configurations have been reset to their original default values.
+
 To be noted, this will only apply to the Salesforce DX MCP server.
