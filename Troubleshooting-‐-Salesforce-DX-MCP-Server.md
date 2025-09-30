@@ -68,7 +68,7 @@ To resolve Node.js configuration issues:
 ...
 ```
 
-## Reset Salesforce DX MCP server
+## Reset Salesforce DX MCP Server
 Custom edits to the DX server configuration may lead to unexpected behavior or errors. To restore the default configuration, follow these steps:
 
 - In the "MCP Servers" view, under the "Installed" tab, locate the "Salesforce DX" server.
