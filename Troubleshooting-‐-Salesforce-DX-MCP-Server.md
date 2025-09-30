@@ -69,9 +69,13 @@ To resolve Node.js configuration issues:
 ```
 
 ## Reset Salesforce DX MCP server
-Sometimes, custom edits to the DX server configuration can cause unexpected behavior or errors in your development environment. If you need to restore the default configuration, follow these steps:
-- Stop and delete the Salesforce DX MCP server.
-- Reload VS Code: press `Ctrl/Cmd+Shift+P` → `Developer: Reload Window`.
-- Confirm that the DX server configurations have been reset to their original default values.
+Custom edits to the DX server configuration may lead to unexpected behavior or errors. To restore the default configuration, follow these steps:
 
-To be noted, this will only apply to the Salesforce DX MCP server.
+- In the "MCP Servers" view, under the "Installed" tab, locate the "Salesforce DX" server.
+- Toggle off the "Salesforce DX" server to disable it first.
+- Click the server entry to expand its details.
+- Click "Delete Server" to remove it.
+- Restart VS Code by pressing `Ctrl/Cmd+Shift+P` → `Developer: Reload Window`.
+- Confirm the DX server configurations have been reset to their default values in the `a4d_mcp_settings.json` file 
+
+Note: Only the Salesforce DX MCP server config would be restored to its default value on restart. Any other server configs should be preserved as is.
