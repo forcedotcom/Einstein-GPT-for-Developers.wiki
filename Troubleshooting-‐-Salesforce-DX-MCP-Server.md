@@ -77,5 +77,7 @@ Custom edits to the DX server configuration may lead to unexpected behavior or e
 - Click "Delete Server" to remove it.
 - Restart VS Code (or Reload by pressing `Ctrl/Cmd+Shift+P` → `Developer: Reload Window`).
 - Confirm the DX server configurations have been reset to their default values in the `a4d_mcp_settings.json` file. 
+<img width="686" height="648" alt="image" src="https://github.com/user-attachments/assets/752915e1-79c4-4499-bfc3-f1906ceadb04" />
+
 
 Note: Only the Salesforce DX MCP server config would be restored to its default value on restart. Any other server configs would be preserved as is.
