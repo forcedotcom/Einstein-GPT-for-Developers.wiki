@@ -1,21 +1,25 @@
 # Node.js Configuration for Salesforce DX MCP Server
 
 
-Agentforce for Developers automatically configures the Salesforce DX MCP server. During setup, Agentforce for Developers attempts to locate a `Node.js` executable that is version 20 or later. If it cannot find a compatible version, Agentforce for Developers issues an error and defaults to "npx" in the command.
+Agentforce for Developers automatically configures the Salesforce DX MCP server. During setup, Agentforce for Developers attempts to locate a `Node.js` executable that is version 20 or later. If it cannot find a compatible version, Agentforce for Developers issues an error.
 
+## Install Node.js for MCP Servers
 
-## Configure Node.js for MCP Server
-To resolve Node.js configuration issues:
-
-1. Download and install Node.js version 20 or newer from the official [Node.js](https://nodejs.org/en/download) website.
-2. Verify the installation by running the command `npx -y @salesforce/mcp@latest --version` in the terminal. Eventually the command should output the version of the MCP server and the version of Node.js. Example output: 
+1. Download and install Node.js version 20 or newer from the official [Node.js](https://nodejs.org/en/download) website using the OS installer.
+2. Verify the installation by running the command in the terminal
+   - `node --version` Example output:
+```
+ % node --version
+v20.19.0
+```
+  - Optionally, you can also verify `npx -y @salesforce/mcp@latest --version`. Eventually the command should output the version of the MCP server and the version of Node.js. Example output: 
    ```
    [stdout-intercepted] @salesforce/mcp/0.21.4 darwin-arm64 node-v20.18.0
    ```
 3. Open the Dev Agent MCP Servers view in Agentforce for Developers.
 4. Click Configure MCP Servers.
 5. In the `a4d_mcp_settings.json` file that opens, update the command with the full path to your npx executable.
-      
+6. Any third-party server installed from the Marketplace e.g. requiring Node.js (`"command": "npx"` in MCP JSON config) would also require installing Node.js as described above.      
 
 ### Example path formats
 
@@ -66,7 +70,7 @@ To resolve Node.js configuration issues:
       ]
     }
 ...
-```
+``` 
 
 ## Reset Salesforce DX MCP Server
 Custom edits to the DX server configuration may lead to unexpected behavior or errors. To restore the default configuration, follow these steps:
