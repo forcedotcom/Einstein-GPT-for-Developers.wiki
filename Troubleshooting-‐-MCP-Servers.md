@@ -7,11 +7,13 @@ Agentforce for Developers automatically configures the Salesforce DX MCP server.
 
 1. Download and install Node.js version 20 or newer from the official [Node.js](https://nodejs.org/en/download) website using the OS installer.
 2. Verify the installation by running the command in the terminal
-   - `node --version` Example output:
+   
+  - `node --version`
 ```
  % node --version
 v20.19.0
 ```
+   
   - Optionally, you can also verify `npx -y @salesforce/mcp@latest --version`. Eventually the command should output the version of the MCP server and the version of Node.js. Example output: 
    ```
    [stdout-intercepted] @salesforce/mcp/0.21.4 darwin-arm64 node-v20.18.0
