@@ -15,6 +15,7 @@ Agentforce for Developers ships pre-configured with the [Salesforce DX MCP serve
 v20.19.0
 ```
   - If `node` is not in the system path, ensure you have installed it using the OS specific installer. 
+  - If you are unable to install Node.js on your system, you can also install [Salesforce CLI](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm) version v2.91.5 or higher using the official installer for Mac or Windows. Salesforce DX MCP server would be configured to run using the sf cli. 
 3. Restart VSCode. Open the Dev Agent MCP Servers view in Agentforce for Developers.
 4. Enable ["Salesforce DX" MCP server](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_mcp_use_core_tools.htm).
 
