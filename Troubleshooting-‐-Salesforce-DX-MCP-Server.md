@@ -19,7 +19,7 @@ v20.19.0
 4. Enable ["Salesforce DX" MCP server](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_mcp_use_core_tools.htm).
 
 ### Third-party MCP servers
-- Any third-party server installed from the Marketplace e.g. requiring Node.js (`"command": "npx"` in MCP JSON config) would also require installing Node.js as described above.      
+- Any third-party server installed from the Marketplace e.g. requiring Node.js (e.g. `"command": "npx"` in MCP JSON config) would also require installing Node.js as described above.      
 - If enabling a MCP server results in a `spawn .. ENOENT` error, it means that the required software that is mentioned in the `command` of the server config is not installed in your system or available in your system path. 
 
 ## Salesforce DX MCP server configuration example
