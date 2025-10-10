@@ -54,7 +54,8 @@ Custom edits to the Salesforce DX MCP server configuration could lead to unexpec
 - Click "Delete Server" to remove it.
 - Restart VS Code (or Reload by pressing `Ctrl/Cmd+Shift+P` → `Developer: Reload Window`).
 - Confirm the DX server configurations have been reset to their default values in the `a4d_mcp_settings.json` file. 
-<img width="686" height="648" alt="image" src="https://github.com/user-attachments/assets/752915e1-79c4-4499-bfc3-f1906ceadb04" />
+<img width="519" height="675" alt="Screenshot 2025-10-10 at 9 47 23 AM" src="https://github.com/user-attachments/assets/7711f26d-249d-4eb1-a090-3223b49aa556" />
+
 
 
 Note: Only the Salesforce DX MCP server config would be restored to its default value on VSCode restart. Any other server configs would be preserved as is.
