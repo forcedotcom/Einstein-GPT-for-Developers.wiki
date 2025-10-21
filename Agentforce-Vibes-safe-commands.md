@@ -4,4 +4,7 @@ Agentforce Vibes safe commands are a list of commands that can be automatically 
 
 #### How it works
 - Every safe command should be added as a separate line to the `a4d_safe_commands` file.
-- An exact string match is performed with the commands in the `a4d_safe_commands` file. User will be prompted to approve if the exact match fails. We will continue to make enhancements to this approach in our future releases.
+- Lines starting with `#` are ignored as comments.
+- An exact string match is performed with the commands in the `a4d_safe_commands` file. 
+  - User will be prompted to approve if the exact match fails. 
+  - We will continue to make enhancements to this approach in our future releases.
