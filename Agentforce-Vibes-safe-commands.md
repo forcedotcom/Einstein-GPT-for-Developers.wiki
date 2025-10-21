@@ -3,5 +3,5 @@
 Agentforce Vibes safe commands are a list of commands that can be automatically run by the Agent without prompting user for approval. The list of safe commands are user controlled. Be cautious of prompt injection or other security risks before adding commands to this list. 
 
 #### How it works
-- Every safe command should be added as a separate line in the `a4d_safe_commands` file.
+- Every safe command should be added as a separate line to the `a4d_safe_commands` file.
 - An exact string match is performed with the commands in the `a4d_safe_commands` file. User will be prompted to approve if the exact match fails. We will continue to make enhancements to this approach in our future releases.
