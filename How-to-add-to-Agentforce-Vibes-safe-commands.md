@@ -1,0 +1,1 @@
+Agentforce Vibes safe commands are a list of commands that can be run without asking for user approval. This is a user controlled list. Be cautious of prompt injection risks before adding commands to this list. 
