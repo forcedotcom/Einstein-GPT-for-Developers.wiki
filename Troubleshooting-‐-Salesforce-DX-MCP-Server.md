@@ -4,6 +4,10 @@
 
 Agentforce Vibes Extension ships pre-configured with the [Salesforce DX MCP server](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_mcp_use_core_tools.htm). During setup, Agentforce Vibes Extension attempts to locate a Node.js executable that is version 20 or later. If it cannot find a compatible version, Agentforce Vibes Extension issues an error.
 
+## Update VS Code
+
+MCP server execution may fail if your VS Code installation is out of date. [Update VS Code](https://code.visualstudio.com/docs/setup/setup-overview#_update-cadence) to make sure MCP servers will run on your system.
+
 ## Install Node.js for MCP Servers
 
 1. [Download and install Node.js](https://nodejs.org/en/download) version 20 or newer using the OS specific installer.
