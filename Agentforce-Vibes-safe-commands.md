@@ -1,5 +1,7 @@
 ### How to add to Agentforce Vibes safe commands
 
+👉 Reference: [Set Up Agentforce Vibes Extension | Agentforce Vibes Extension | Salesforce Developers](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/einstein-setup.html#add-to-agentforce-vibes-safe-commands)
+
 Agentforce Vibes safe commands are a list of commands that can be automatically run by the Agent without prompting user for approval. The list of safe commands are user controlled. Be cautious of prompt injection or other security risks before adding commands to this list. 
 
 #### How it works
