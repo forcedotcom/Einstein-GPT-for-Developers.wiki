@@ -11,7 +11,7 @@ before servers can be used from Agentforce Vibes.
 **On this page:**
 - [Server Not Enabled in Org Setup](#server-not-enabled-in-org-setup)
 - [Wrong URL for Org Type](#wrong-url-for-org-type)
-- [Insufficient JWT Scopes](#insufficient-jwt-scopes)
+- [Insufficient Token Scopes](#insufficient-token-scopes)
 - [Access Denied](#access-denied)
 - [Authentication Failure](#authentication-failure)
 
@@ -41,25 +41,21 @@ Platform-hosted MCP server URLs differ by org type. Using a production URL again
 org (or vice versa) results in a 404.
 
 **Resolution:** Update the `url` in your MCP server config (`a4d_mcp_settings.json`) to match
-your connected org type, then reconnect.
-
-| Org type | URL prefix |
-|----------|-----------|
-| Production / Developer Edition | `https://api.salesforce.com/platform/mcp/` |
-| Sandbox / Scratch org | `https://<mydomain>.sandbox.my.salesforce-apis.com/platform/mcp/` |
+your connected org type, then reconnect. Refer to
+[Set Up Platform-Hosted MCP Servers](https://help.salesforce.com/s/articleView?id=platform.hosted_mcp_servers_setup.htm&type=5)
+for the correct URL for your org type.
 
 ---
 
-### Insufficient JWT Scopes
+### Insufficient Token Scopes
 
-**Error message:** `Insufficient JWT scopes for the Salesforce platform MCP server (HTTP 403). Required scopes: api, sf_api, einstein_gpt_api.`
+**Error message:** `The current token does not have the required scopes for platform MCP access (HTTP 403).`
 
-The JWT used for authentication is missing one or more required OAuth scopes.
+The token used for authentication does not have the required OAuth scopes for platform MCP access.
 
-**Resolution:** During beta, full tool access requires a token obtained from the `/ide/mcp/auth`
-endpoint. Check back for updates when this feature reaches GA.
-
-Required scopes: `api`, `sf_api`, `einstein_gpt_api`
+**Resolution:** Refer to
+[Set Up Platform-Hosted MCP Servers](https://help.salesforce.com/s/articleView?id=platform.hosted_mcp_servers_setup.htm&type=5)
+for the required token configuration. This is a known limitation during the beta period.
 
 ---
 
@@ -82,9 +78,9 @@ permission set.
 
 **Error message:** `Authentication failed for the Salesforce platform MCP server (HTTP 401). The JWT token may be expired or invalid. Try disconnecting and reconnecting to your org.`
 
-The JWT used for authentication is no longer valid.
+The token used for authentication is no longer valid.
 
 **Resolution:**
 1. Run the **SF: Disconnect from Org** command.
 2. Run the **SF: Connect to Org** command to re-authenticate.
-3. Re-enable the MCP server — a fresh JWT will be obtained automatically.
+3. Re-enable the MCP server — a fresh token will be obtained automatically.
