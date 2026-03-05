@@ -8,6 +8,13 @@ fails to connect, use the guidance below to diagnose and fix the issue.
 [Set Up Platform-Hosted MCP Servers](https://help.salesforce.com/s/articleView?id=platform.hosted_mcp_servers_setup.htm&type=5)
 before servers can be used from Agentforce Vibes.
 
+**On this page:**
+- [Server Not Enabled in Org Setup](#server-not-enabled-in-org-setup)
+- [Wrong URL for Org Type](#wrong-url-for-org-type)
+- [Insufficient JWT Scopes](#insufficient-jwt-scopes)
+- [Access Denied](#access-denied)
+- [Authentication Failure](#authentication-failure)
+
 ---
 
 ### Server Not Enabled in Org Setup
