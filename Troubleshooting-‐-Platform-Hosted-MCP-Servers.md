@@ -4,9 +4,7 @@ Agentforce Vibes connects to Salesforce platform-hosted MCP servers using an org
 authentication — no OAuth client credentials are required. If a platform-hosted MCP server
 fails to connect, use the guidance below to diagnose and fix the issue.
 
-**Prerequisites:** Your org admin must complete the platform-hosted MCP server setup described in
-[Set Up Platform-Hosted MCP Servers](https://help.salesforce.com/s/articleView?id=platform.hosted_mcp_servers_setup.htm&type=5)
-before servers can be used from Agentforce Vibes.
+**Prerequisites:** Your org admin must activate the Platform Hosted MCP servers using the information [text](https://help.salesforce.com/s/articleView?language=en_US&id=platform.hosted_mcp_servers.htm&type=5)
 
 **On this page:**
 - [Server Not Enabled in Org Setup](#server-not-enabled-in-org-setup)
