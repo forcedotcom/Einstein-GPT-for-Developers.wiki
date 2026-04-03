@@ -22,8 +22,8 @@ The MCP server has not been activated in your org.
 
 **Resolution:**
 1. Log in to your org as an admin.
-2. Navigate to **Setup > Einstein > Agent MCP Servers**.
-3. Find the server by name and toggle it **Enabled**.
+2. Navigate to **Setup > MCP Servers**.
+3. Find the server by name and Activate it.
 4. In Agentforce Vibes, reconnect the MCP server.
 
 ---
