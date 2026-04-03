@@ -26,6 +26,4 @@ The MCP server has not been activated in your org.
 3. Find the server by name and toggle it **Enabled**.
 4. In Agentforce Vibes, reconnect the MCP server.
 
-See also: [Set Up Platform-Hosted MCP Servers](https://help.salesforce.com/s/articleView?id=platform.hosted_mcp_servers_setup.htm&type=5)
-
 ---
